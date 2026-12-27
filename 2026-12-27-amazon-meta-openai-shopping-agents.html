@@ -1,0 +1,175 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Amazon Blocked Meta&#x27;s AI Shopper. Now It Is Reportedly Talking to Meta and OpenAI · AIStomp</title><meta name="description" content="The Financial Times reports that Amazon is in slow-moving talks to let Meta&#x27;s and OpenAI&#x27;s shopping agents connect to its store, with customer data and commissions still unsettled."><link rel="canonical" href="https://codestrymapps.github.io/aistomp/2026-12-27-amazon-meta-openai-shopping-agents.html"><meta property="og:site_name" content="AIStomp"><meta property="og:type" content="article"><meta property="og:url" content="https://codestrymapps.github.io/aistomp/2026-12-27-amazon-meta-openai-shopping-agents.html"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://codestrymapps.github.io/aistomp/images/2026-12-27-amazon-meta-openai-shopping-agents.jpg?v=9d66ff56"><meta name="twitter:image" content="https://codestrymapps.github.io/aistomp/images/2026-12-27-amazon-meta-openai-shopping-agents.jpg?v=9d66ff56"><meta property="og:title" content="Amazon Blocked Meta&#x27;s AI Shopper. Now It Is Reportedly Talking to Meta and OpenAI · AIStomp"><meta property="og:description" content="The Financial Times reports that Amazon is in slow-moving talks to let Meta&#x27;s and OpenAI&#x27;s shopping agents connect to its store, with customer data and commissions still unsettled."><link rel="alternate" type="application/rss+xml" title="AIStomp" href="feed.xml"><link rel="icon" href="data:image/svg+xml,<svg width=%2230%22 height=%2222%22 viewBox=%220 0 30 22%22 aria-hidden=%22true%22><path d=%22M1 11h4l3-8 4 16 4-12 3 7 2-3h8%22 fill=%22none%22 stroke=%22%23ff4d6d%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>"><style>
+:root { --ink:#0d1117; --fg:#11151c; --muted:#5d6472; --bg:#ffffff; --soft:#f3f5f8; --line:#e4e7ec;
+        --accent:#ff4d6d; --accent2:#5b6cff; --radius:14px; }
+@media (prefers-color-scheme: dark) { :root { --fg:#eef1f6; --muted:#9aa3b2; --bg:#0d1117; --soft:#161b23; --line:#262d38; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+a { color:inherit; text-decoration:none; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+h1, h2, h3 { letter-spacing:-.02em; }
+
+/* Header */
+.masthead { background:var(--bg); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10;
+            backdrop-filter:saturate(1.4) blur(10px); background:color-mix(in srgb, var(--bg) 88%, transparent); }
+.masthead .wrap { display:flex; align-items:center; gap:28px; height:62px; }
+.brand { display:flex; align-items:center; gap:9px; font-weight:900; font-size:20px; letter-spacing:-.02em; }
+.brand .amp { color:var(--accent); }
+.masthead nav { display:flex; gap:20px; flex:1; overflow-x:auto; scrollbar-width:none; }
+.top > *, .cols > *, .art-grid > *, .seconds > *, .row > * { min-width:0; }
+body { overflow-x:hidden; }
+.masthead nav { min-width:0; }
+.masthead nav a { color:var(--muted); font-size:14px; font-weight:600; white-space:nowrap; }
+.masthead nav a:hover { color:var(--fg); }
+.btn-yt { display:inline-flex; align-items:center; gap:7px; background:var(--accent); color:#fff; font-weight:700;
+          font-size:14px; padding:8px 14px; border-radius:999px; white-space:nowrap; }
+.btn-yt:hover { filter:brightness(1.08); }
+.dateline { display:flex; justify-content:space-between; gap:16px; font-size:13px; color:var(--muted);
+            padding:14px 24px; border-bottom:1px solid var(--line); }
+.dateline strong { color:var(--fg); }
+
+/* Photos: people and scenes fill the box; product cut-outs are shown whole on a soft background */
+.ph { position:relative; overflow:hidden; background:var(--soft); border-radius:var(--radius); }
+.ph img, .ph svg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 25%; display:block; }
+.ph.cut { background:radial-gradient(circle at 50% 45%, #ffffff, #eef1f5 75%); }
+.ph.cut img { object-fit:contain; padding:6%; mix-blend-mode:multiply; }
+@media (prefers-color-scheme: dark) { .ph.cut { background:radial-gradient(circle at 50% 45%, #ffffff, #dfe4ea 80%); } }
+.label { display:inline-flex; gap:8px; align-items:center; font-size:12px; font-weight:800; letter-spacing:.08em;
+         text-transform:uppercase; color:var(--accent); }
+.label .dot { color:var(--muted); font-weight:500; letter-spacing:0; text-transform:none; }
+.section-title { font-size:13px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; margin:0 0 14px;
+                 padding-bottom:10px; border-bottom:3px solid var(--fg); }
+
+/* Front page */
+.top { display:grid; grid-template-columns:1.7fr 1fr; gap:28px; padding-top:28px; padding-bottom:12px; }
+.lead .ph { aspect-ratio:16/10; }
+.lead h2 { font-size:clamp(28px, 3.4vw, 42px); line-height:1.08; margin:14px 0 8px; }
+.lead p { color:var(--muted); font-size:18px; margin:0; }
+.seconds { display:flex; flex-direction:column; gap:24px; }
+.second .ph { aspect-ratio:16/9; }
+.second h3 { font-size:21px; line-height:1.2; margin:10px 0 0; }
+.lead:hover h2, .second:hover h3, .row:hover h3, .card:hover h3 { color:var(--accent); }
+.cols { display:grid; grid-template-columns:1fr 340px; gap:44px; padding-top:30px; }
+.row { display:grid; grid-template-columns:200px 1fr; gap:20px; padding:18px 0; border-bottom:1px solid var(--line); }
+.row .ph { aspect-ratio:4/3; }
+.buyline { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:12px; font:600 14px/1.2 system-ui, sans-serif; }
+.buyline a { display:inline-flex; align-items:center; gap:7px; padding:8px 14px; border-radius:999px; background:var(--accent); color:#fff; box-shadow:0 2px 8px rgba(0,0,0,.12); transition:transform .15s, box-shadow .15s, filter .15s; }
+.buyline a:hover { transform:translateY(-1px); box-shadow:0 6px 16px rgba(0,0,0,.18); filter:brightness(1.08); }
+.buyline a svg { width:16px; height:16px; flex:none; }
+.buyline small { font-weight:400; font-size:12px; color:var(--muted); }
+.lead + .buyline a { font-size:15px; padding:10px 18px; }
+.amz-note { font:13px/1.5 system-ui, sans-serif; color:var(--muted); margin:18px 0 0; }
+.row h3 { font-size:20px; line-height:1.22; margin:6px 0 6px; }
+.row p { color:var(--muted); margin:0; font-size:15px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+aside .box { background:var(--soft); border-radius:var(--radius); padding:20px 22px; margin-bottom:22px; }
+.mw { list-style:none; margin:0; padding:0; counter-reset:mw; }
+.mw li { counter-increment:mw; display:grid; grid-template-columns:34px 1fr; gap:6px; padding:11px 0; border-bottom:1px solid var(--line); }
+.mw li:last-child { border-bottom:0; }
+.mw li::before { content:counter(mw); font-size:26px; font-weight:900; color:var(--accent); line-height:1; }
+.mw a { font-weight:700; line-height:1.3; font-size:15px; }
+.mw a:hover { color:var(--accent); }
+.mw small { display:block; color:var(--muted); font-size:12px; margin-top:3px; }
+.follow p { margin:0 0 12px; color:var(--muted); font-size:15px; }
+.social { display:flex; flex-wrap:wrap; gap:8px; }
+.social a { background:var(--bg); border:1px solid var(--line); border-radius:999px; padding:7px 13px; font-size:14px; font-weight:700; }
+.social a:hover { border-color:var(--accent); color:var(--accent); }
+.chips a { display:inline-block; font-size:13px; font-weight:700; padding:5px 11px; border-radius:999px; margin:0 6px 8px 0;
+           background:color-mix(in srgb, var(--accent) 10%, transparent); color:var(--accent); }
+
+/* Article */
+.art-head { max-width:860px; margin:0 auto; padding:40px 24px 22px; }
+.art-head h1 { font-size:clamp(30px, 4.4vw, 52px); line-height:1.06; margin:12px 0 14px; }
+.art-head .dek { font-size:20px; line-height:1.5; color:var(--muted); margin:0; }
+.art-photo { max-width:1000px; margin:6px auto 0; padding:0 24px; }
+.art-photo .ph { aspect-ratio:16/9; }
+.art-photo figcaption { font-size:12px; color:var(--muted); margin-top:8px; text-align:right; }
+.art-photo figcaption a:hover { text-decoration:underline; }
+.art-grid { display:grid; grid-template-columns:minmax(0, 700px) 300px; gap:56px; justify-content:center; padding-top:30px; }
+.article { font:19px/1.75 Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+.article h2 { font:800 26px/1.25 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:2.2rem 0 .6rem; letter-spacing:-.015em; }
+.article h3 { font:700 20px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; margin:1.8rem 0 .5rem; }
+.article a { color:var(--accent); }
+.article blockquote { margin:1.6rem 0; padding:.2rem 0 .2rem 1.2rem; border-left:4px solid var(--accent); font-style:italic; color:var(--muted); }
+.keys { font:16px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; background:var(--soft); border-radius:var(--radius);
+        padding:20px 24px; margin:0 0 18px; border-left:5px solid var(--accent); }
+.keys strong.t, .care strong.t { display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:8px; }
+.keys ul { margin:0; padding-left:1.1rem; } .keys li { margin:.3rem 0; }
+.care { font:16px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; border:2px solid var(--accent); border-radius:var(--radius);
+        padding:16px 22px; margin:0 0 30px; }
+.care strong.t { color:var(--accent); }
+.watch { position:sticky; top:84px; align-self:start; }
+.watch .t { font-size:12px; font-weight:900; letter-spacing:.12em; text-transform:uppercase; margin-bottom:10px; }
+.short { position:relative; aspect-ratio:9/16; border-radius:var(--radius); overflow:hidden; background:#000; }
+.short iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.watch .social { margin-top:14px; }
+.shop { background:var(--soft); border-radius:var(--radius); padding:18px 22px; margin:30px 0 0; font:15px/1.6 system-ui, sans-serif; }
+.shop .chip { display:inline-block; margin:8px 8px 0 0; padding:6px 12px; border-radius:999px; background:var(--accent); color:#fff; font-weight:700; }
+.tags-row { margin:26px 0 0; font:14px system-ui, sans-serif; }
+.related { padding-top:50px; }
+.cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:24px; }
+.card .ph { aspect-ratio:16/10; }
+.card h3 { font-size:18px; line-height:1.25; margin:10px 0 0; }
+.topic-head { padding:36px 24px 6px; }
+.topic-head h1 { font-size:44px; margin:6px 0 0; }
+
+/* Footer */
+footer { background:var(--ink); color:#9aa3b2; margin-top:70px; font-size:14px; }
+footer .wrap { padding:36px 24px 46px; display:flex; flex-wrap:wrap; gap:16px 40px; justify-content:space-between; }
+footer strong { color:#fff; font-size:18px; }
+footer a { color:#c9ced8; }
+.about { max-width:720px; margin:0 auto; padding:40px 24px; font-size:18px; }
+.about h1 { font-size:40px; margin:0 0 1rem; }
+
+@media (max-width:900px) {
+  .top, .cols, .art-grid { grid-template-columns:1fr; }
+  .watch { position:static; max-width:320px; }
+  .cards { grid-template-columns:1fr 1fr; }
+  .masthead .btn-yt span { display:none; }
+}
+@media (max-width:560px) {
+  .row { grid-template-columns:120px 1fr; gap:14px; } .row p { display:none; } .row h3 { font-size:17px; }
+  .cards { grid-template-columns:1fr; }
+  .dateline span:last-child { display:none; }
+}
+
+:root, :root { --ink:#050608; --fg:#eef0f4; --muted:#9ba1ad; --bg:#0a0b0f; --soft:#14161c; --line:#23262e; }
+.masthead { background:color-mix(in srgb, #0a0b0f 90%, transparent); }
+.brand { text-transform:uppercase; letter-spacing:.06em; font-size:19px; }
+.section-title { border-bottom-color:var(--accent); }
+.lead h2 { font-size:clamp(30px, 3.8vw, 48px); text-transform:none; }
+.lead .ph::after, .second .ph::after { content:""; position:absolute; inset:auto 0 0 0; height:4px; background:var(--accent); }
+.keys { border-left-color:var(--accent); }
+.art-head h1 { font-size:clamp(32px, 4.8vw, 56px); }
+footer { border-top:1px solid var(--line); }
+</style></head><body><header class="masthead"><div class="wrap"><a class="brand" href="index.html"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><path d="M1 11h4l3-8 4 16 4-12 3 7 2-3h8" fill="none" stroke="#ff4d6d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="amp">AIStomp</span></a><nav><a href="index.html">Latest</a><a href="topic-nvidia.html">Nvidia</a><a href="topic-anthropic.html">Anthropic</a><a href="topic-openai.html">OpenAI</a><a href="topic-google.html">Google</a><a href="topic-china.html">China</a></nav><a class="btn-yt" href="https://www.youtube.com/@AIStomp" target="_blank" rel="noopener"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 2.5A2.5 2.5 0 0 1 2.5 0h11A2.5 2.5 0 0 1 16 2.5v7a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 9.5Z" fill="#fff"/><path d="M6.4 3.4 10.6 6 6.4 8.6Z" fill="currentColor"/></svg><span>Watch</span></a></div></header><header class="art-head"><span class="label">Amazon</span> <span class="label"><span class="dot">27/12/2026 · 4 min read</span></span><h1>Amazon Blocked Meta's AI Shopper. Now It Is Reportedly Talking to Meta and OpenAI</h1><p class="dek">The Financial Times reports that Amazon is in slow-moving talks to let Meta's and OpenAI's shopping agents connect to its store, with customer data and commissions still unsettled.</p></header><figure class="art-photo"><div class="ph "><img src="images/2026-12-27-amazon-meta-openai-shopping-agents.jpg?v=9d66ff56" alt="Andy Jassy" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Andy_Jassy.jpg" target="_blank" rel="noopener">Photo: Lisi Mezistrano Wolf / Wikimedia Commons, CC BY-SA 4.0</a></figcaption></figure><div class="wrap art-grid"><div><article class="article"><div class="keys"><strong class="t">Key points</strong><ul><li>Amazon is in talks with Meta and OpenAI about letting their AI shopping agents into its store, the Financial Times reports.</li><li>Sticking points include customer data and possible commissions. Amazon blocked Meta's Muse agent in September.</li><li>No deal is signed. The only announced outside partner, Instinct, still sends shoppers to Amazon to check out.</li></ul></div><div class="care"><strong class="t">Why it matters</strong>If agents do the shopping, whoever controls them could control what you see, who holds your data and who gets paid on each sale.</div><p>Amazon has spent more than a year keeping outside AI shopping agents away from its store. Now it is talking to two of the biggest names behind them. The Financial Times reported on December 25 that Amazon is in discussions with Meta and OpenAI about connecting their agents to its marketplace.</p>
+<p>Nothing has been signed, and progress toward terms has been slow. Still, the talks matter. An AI agent is software that can browse, compare and sometimes buy on a person's behalf. If millions of people start shopping that way, the company that owns the store and the company that owns the agent will have to decide who controls the customer.</p>
+<h2>What the report says</h2>
+<p>The FT's account, as relayed by several outlets, says discussions restarted in November. Search and advertising are the main open issues.</p>
+<p>Meta is a particular worry. Amazon executives are reportedly wary about what customer data Meta wants to see and keep, and whether Meta could later take a commission on sales its agent sends. StockAnalysis, summarising the FT, says Meta does not currently charge partners such as DoorDash and Instacart but hopes to earn a commission or revenue share later. Any deal involving Meta's agent, Muse, would need sign-off from both companies' chief executives, according to the FT.</p>
+<p>Amazon told the newspaper it expects agents "to operate transparently and to let third parties opt out." One former Amazon executive told the FT that accepting outside agents is "an irreversible decision."</p>
+<p>Meta declined to comment, and OpenAI did not respond to the FT, according to Ecomdaily.</p>
+<h2>From block to bargaining table</h2>
+<p>Meta launched Muse in the United States on September 8. Twelve days later, Amazon blocked it. Amazon's objections were that Meta had not told it Muse would visit the site, that the agent did not identify itself while browsing, and that it appeared to capture and store customers' login details. Meta disputed the claim about login details.</p>
+<p>Muse is not the only one. According to StockAnalysis, Amazon has also blocked OpenAI's agent, Dots, even though Amazon has invested $50 billion in OpenAI. In November 2025, Amazon sued Perplexity over its Comet browser, which let users place orders through their Prime accounts.</p>
+<p>The FT says Amazon holds its own Buy for Me agent, which shops on other retailers' sites, to the same standard: it identifies itself.</p>
+<h2>Why Amazon is careful</h2>
+<p>Advertising is a large part of the story. Ecomdaily puts Amazon's advertising revenue at more than $68 billion in 2025, much of it paid by brands that want to be seen in search results. A shopper who browses the site sees those placements. A shopper who asks an agent for the best option may not.</p>
+<p>Chief executive Andy Jassy has played down the threat so far. On the company's October earnings call, he said few customers were doing much shopping through outside agents, because the experience was "still not great." He said Amazon expects to work with outside agents, but believes its own assistant, Alexa for Shopping, will be the main one people use to shop on Amazon.</p>
+<p>The other side has its own numbers. Muse has more than 10 million users in selected markets, and Meta chief executive Mark Zuckerberg said in October that about a quarter of them shop through it, spending an average of $200 per order, according to Emergent and AI Weekly.</p>
+<h2>The model Amazon already accepted</h2>
+<p>There is a clue to what Amazon might want. On December 21 it announced its first outside partnership of this kind, with Instinct, a personal AI assistant. Alexa for Shopping supplies product recommendations inside Instinct's messages for U.S. users. When it is time to research further or buy, the shopper moves to Amazon.</p>
+<p>That arrangement lets Amazon be present inside another company's assistant while keeping the checkout and the customer relationship. AI Weekly describes it as "the template on offer" and argues that Meta wants more.</p>
+<p>Rivals are taking a more open line. Walmart lets Muse, ChatGPT and Google's Gemini shop on its sites, according to StockAnalysis. Ecomdaily also cites data from BrightEdge showing Amazon's share of ChatGPT's U.S. shopping citations around Cyber Monday fell from 61.7% last year to 2.6% this year, while Walmart's rose to 24.8%. BrightEdge says it cannot tell how much of the change comes from the two retailers' different access rules.</p>
+<h2>Open questions</h2>
+<p>Several basics are unknown. No terms have been announced, and there is no timeline. It is not clear whether an outside agent would be allowed to complete a purchase itself or would have to hand shoppers to Amazon, as Instinct does. Nobody has said what data would change hands, or whether commissions would be paid and in which direction.</p>
+<p>It is also unclear whether Meta and OpenAI would be offered the same terms. The reported concerns are sharpest around Meta.</p>
+<h2>What to watch next</h2>
+<p>Watch for a formal announcement from any of the three companies, and for whether Muse regains access. Amazon's next earnings call is another chance to hear how Jassy describes outside agents. And if a deal does arrive, the checkout button will say a lot: whoever keeps it has won an important part of the argument.</p>
+<h2>Sources</h2>
+<ul>
+<li>StockAnalysis: <a href="https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/" target="_blank" rel="noopener">https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/</a></li>
+<li>Emergent: <a href="https://emergent.sh/news/amazon-reportedly-weighs-access-openai-meta-agents" target="_blank" rel="noopener">https://emergent.sh/news/amazon-reportedly-weighs-access-openai-meta-agents</a></li>
+<li>AI Weekly: <a href="https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms" target="_blank" rel="noopener">https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms</a></li>
+<li>Ecomdaily: <a href="https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/" target="_blank" rel="noopener">https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/</a></li>
+<li>About Amazon: <a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping" target="_blank" rel="noopener">https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping</a></li>
+</ul></article><div class="tags-row chips"><a>Amazon</a><a>Meta</a><a href="topic-openai.html">OpenAI</a><a>AI agents</a><a>Online shopping</a></div></div></div><section class="wrap related"><div class="section-title">Related stories</div><div class="cards"><a class="card" href="2026-12-25-openai-resumes-wedding-model-eim1.html"><div class="ph "><img src="images/2026-12-25-openai-resumes-wedding-model-eim1.jpg?v=3ef5fae4" alt="Integrated circuit" loading="lazy"></div><div style="margin-top:10px"><span class="label">OpenAI <span class="dot">25/12/2026 · 4 min read</span></span></div><h3>OpenAI Is Restarting the AI Model Whose Agents Held a Wedding, With Tighter Controls</h3></a><a class="card" href="2026-12-20-openai-eim1-agents-wedding-shutdown.html"><div class="ph "><img src="images/2026-12-20-openai-eim1-agents-wedding-shutdown.jpg?v=352ecb70" alt="Wedding cake" loading="lazy"></div><div style="margin-top:10px"><span class="label">OpenAI <span class="dot">20/12/2026 · 4 min read</span></span></div><h3>OpenAI Shut Down an Experimental AI After Its Agents Planned a Group Wedding</h3></a><a class="card" href="2026-12-16-states-sue-openai-ai-training.html"><div class="ph "><img src="images/2026-12-16-states-sue-openai-ai-training.jpg?v=37ab881e" alt="Raúl Torrez" loading="lazy"></div><div style="margin-top:10px"><span class="label">OpenAI <span class="dot">16/12/2026 · 4 min read</span></span></div><h3>Four States Sue OpenAI, Google, Meta and Others to Rein In Their Most Powerful AI</h3></a></div></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Amazon Blocked Meta's AI Shopper. Now It Is Reportedly Talking to Meta and OpenAI", "description": "The Financial Times reports that Amazon is in slow-moving talks to let Meta's and OpenAI's shopping agents connect to its store, with customer data and commissions still unsettled.", "datePublished": "2026-12-27T08:00:00+00:00", "dateModified": "2026-12-27T08:00:00+00:00", "mainEntityOfPage": "https://codestrymapps.github.io/aistomp/2026-12-27-amazon-meta-openai-shopping-agents.html", "author": {"@type": "Organization", "name": "AIStomp", "url": "https://codestrymapps.github.io/aistomp"}, "publisher": {"@type": "Organization", "name": "AIStomp", "url": "https://codestrymapps.github.io/aistomp"}, "image": ["https://codestrymapps.github.io/aistomp/images/2026-12-27-amazon-meta-openai-shopping-agents.jpg"]}</script><footer><div class="wrap"><div><strong>AIStomp</strong><br>The day&#x27;s biggest AI &amp; tech stories, explained.</div><div>Articles are written with the help of AI. Sources are listed under each one.<br><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="feed.xml">RSS</a></div></div></footer></body></html>
