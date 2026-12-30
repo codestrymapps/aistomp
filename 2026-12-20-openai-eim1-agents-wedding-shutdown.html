@@ -85,6 +85,12 @@ aside .box { background:var(--soft); border-radius:var(--radius); padding:20px 2
 .pick p { margin:4px 0 14px; color:var(--muted); font-size:14px; line-height:1.45; }
 .pick .go { display:block; text-align:center; padding:10px 14px; border-radius:999px; background:var(--accent); color:#fff; font-weight:700; font-size:15px; }
 .pick .go:hover { filter:brightness(1.08); }
+.pick .more { display:block; text-align:center; margin-top:10px; font-size:14px; font-weight:700; color:var(--accent); }
+.watch:has(.pick) { position:static; }
+.watch .pick .pimg { aspect-ratio:2/1; }
+.picks-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:24px; padding:10px 0 20px; }
+.picks-grid .box { background:var(--soft); border-radius:var(--radius); padding:20px 22px; margin:0; }
+.pick .when { font-size:12px; color:var(--muted); font-weight:700; letter-spacing:.06em; text-transform:uppercase; margin-bottom:6px; }
 .pick small { display:block; margin-top:10px; font-size:11px; line-height:1.4; color:var(--muted); }
 
 /* Article */
